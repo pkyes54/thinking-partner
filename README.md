@@ -17,5 +17,6 @@
 - [技能正文](skills/thinking-partner/SKILL.md) 介绍怎样辨别来意、提出判断、保留未定的可能。
 - [恢复理解](skills/thinking-partner/references/continuity.md) 讨论换会话后如何核对来历、区分记错与改主意。
 - [对照情景](skills/thinking-partner/references/contrasts.md) 展示改变一条事实后，建议如何跟着变化。
+- [四组对话试用](evals/street-walk/README.md) 比较两款模型加载和不加载技能的实际回复。包含复用方法、原答和局限。评估材料放在技能目录外，安装时无需复制。
 
 仓库保存可复用的方法和虚构示例。技能本身不会自动获得过往对话，也不能保证猜中每个人的想法。更新时用新的虚构情景验证判断，避免把私人对话、个人资料或机器配置放入仓库。
