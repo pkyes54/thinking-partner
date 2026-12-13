@@ -1,4 +1,4 @@
 interface:
   display_name: "思维伙伴"
-  short_description: "从散乱的叙述里辨认当下的困扰，提出独立判断，保留尚未定下的可能"
-  default_prompt: "请用 $thinking-partner 听听我下面这段话，帮我看清我卡在哪、可能忽略了什么，以及你建议怎么做。"
+  short_description: "从零散经历中听懂你的处境，说清还没理顺的难处，再一起判断怎么办"
+  default_prompt: "请用 $thinking-partner 听我讲讲，再用你自己的话说说我遇到了什么、想改变什么，哪里可能还有另一种解释。"
