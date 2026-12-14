@@ -98,20 +98,18 @@ A good reflection gives someone something specific to correct. He gets to tell u
 Copy this into an assistant that can access GitHub and install skills on your machine. If you already have the repository URL, send it with “Install Thinking Partner for Codex across my projects.” A link alone may get you a description of the project.
 
 ```text
-Install Thinking Partner for my personal use across projects in Codex.
-Read html_url from https://api.github.com/repositories/1494725595 and use it as REPO_URL. For a private repo use existing GitHub authentication. Verify the repository name thinking-partner and skills/thinking-partner/SKILL.md.
-Check for a skill with that name first. If one exists, tell me how it differs and leave it intact. Otherwise set DISABLE_TELEMETRY=1 for this installation and run npx skills add REPO_URL --skill thinking-partner -a codex -g -y with the resolved URL.
-Check the files and whether Codex can find the skill. Give me one prompt to try. If access fails, tell me where it stopped. Don't substitute another repository.
+Install Thinking Partner from https://github.com/pkyes54/thinking-partner in Codex for my personal use across projects.
+Check for an existing copy first. If found, explain the differences and leave it intact. Otherwise set DISABLE_TELEMETRY=1 for this installation and run the following command.
+npx skills add https://github.com/pkyes54/thinking-partner --skill thinking-partner -a codex -g -y
+Check the Codex skill list and give me one prompt to try.
 ```
-
-Private repositories require read access. If anonymous access returns 404, an assistant with GitHub CLI already signed in can use `gh api repositories/1494725595 --jq .html_url` or the repository URL you provide. Keep access tokens out of chat.
 
 ### Install with skills.sh
 
-You’ll need Node.js, npx and Git. Copy the repository URL from **Code → HTTPS** on GitHub and replace the text in quotes below. Or type `npx skills add`, a space, the repository URL and ` --skill thinking-partner -a codex -g`.
+You’ll need Node.js, npx and Git. The first line installs the skill. Check the second line’s output for `thinking-partner`. If it’s already installed, compare versions and any local changes first.
 
 ```sh
-npx skills add "REPO_URL" --skill thinking-partner -a codex -g
+npx skills add https://github.com/pkyes54/thinking-partner --skill thinking-partner -a codex -g
 npx skills list -g -a codex
 ```
 

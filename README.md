@@ -98,20 +98,18 @@
 把下面一段发给能联网、能在你的电脑上安装技能的 AI。整段可以直接复制。已有这个仓库的链接，也可以把链接和「帮我把思维伙伴装到 Codex，所有项目可用」一起发过去。只发网址时，助手可能会先介绍项目。
 
 ```text
-请帮我把思维伙伴安装到 Codex，供我个人在各项目中使用。
-从 https://api.github.com/repositories/1494725595 读取 html_url 得到仓库地址（若为私有，用现有 GitHub 登录权限查询）。核对仓库名 thinking-partner 和 skills/thinking-partner/SKILL.md。
-先检查是否已经装过同名技能，有就告诉我差异，别覆盖。没有就为这次安装设置 DISABLE_TELEMETRY=1，用 npx skills add 仓库地址 --skill thinking-partner -a codex -g -y 安装，把“仓库地址”换成刚才得到的地址。
-装完核对技能文件和 Codex 能否找到它，给我一句可以直接试的话。无法访问时告诉我卡在哪，不要改装其他同名项目。
+请帮我把 https://github.com/pkyes54/thinking-partner 的思维伙伴安装到 Codex，所有项目可用。
+先检查是否有同名技能，有就告诉我区别，别覆盖。没有就为这次安装设置 DISABLE_TELEMETRY=1，再运行下面的命令。
+npx skills add https://github.com/pkyes54/thinking-partner --skill thinking-partner -a codex -g -y
+装完请检查 Codex 的技能列表，给我一句可以直接试的话。
 ```
-
-私有仓库需要已有读取权限。匿名访问返回 404 时，助手可用已登录的 GitHub CLI 执行 `gh api repositories/1494725595 --jq .html_url`，或直接使用你给的仓库地址。不要在聊天里贴访问令牌。
 
 ### 自己用 skills.sh 安装
 
-需要 Node.js、npx 和 Git。在 GitHub 的 **Code → HTTPS** 复制仓库地址，替换第一条命令里引号内的文字。也可以在终端输入 `npx skills add`，加一个空格后粘贴仓库地址，再接上 ` --skill thinking-partner -a codex -g`。
+需要 Node.js、npx 和 Git。第一行安装，第二行检查列表里是否出现 `thinking-partner`。已装过同名技能时，先比较版本和本地修改。
 
 ```sh
-npx skills add "仓库地址" --skill thinking-partner -a codex -g
+npx skills add https://github.com/pkyes54/thinking-partner --skill thinking-partner -a codex -g
 npx skills list -g -a codex
 ```
 
