@@ -162,3 +162,5 @@ $thinking-partner 我把流程全写下来了，还是每次得在旁边盯着�
 ---
 
 当前版本由 GPT-6.3 Astra High 完成编写。
+
+[MIT License](LICENSE) · Copyright (c) 2026 Thinking Partner contributors

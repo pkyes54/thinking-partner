@@ -162,3 +162,5 @@ The following materials are in Chinese. Explore [how context changes a reply](sk
 ---
 
 This version was written by GPT-6.3 Astra High.
+
+[MIT License](LICENSE) · Copyright (c) 2026 Thinking Partner contributors
