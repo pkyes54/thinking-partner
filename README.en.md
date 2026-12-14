@@ -6,6 +6,8 @@
 
 Thinking Partner is a Codex skill for the conversations that start with “I don’t even know how to ask this.” Start with a small incident. Change your mind halfway through. The skill guides Codex to listen for what connects the pieces. When you’re ready, you can work out together what’s worth doing differently.
 
+> **Model notes**  We wrote this version with GPT-6.3 Astra and use it with that model day to day. We suggest trying GPT-6.3 Astra or Gemini 4. We haven’t verified how well it works with other models. An [early comparison](evals/street-walk/README.md) included Sol 6.2, but the sample was too small to establish a consistent benefit.
+
 [Install and try it](#try-it-in-codex) · [Another story](#walk)
 
 ## “More people are drawing than ever. I’m thinking of shutting the group down.”
