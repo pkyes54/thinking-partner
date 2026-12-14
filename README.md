@@ -1,5 +1,7 @@
 # 思维伙伴 · Thinking Partner
 
+**中文** · [English](README.en.md)
+
 **把理解到的东西复述出来，让对方能从中认出自己。**
 
 一个中文 Codex 技能。你可以从一件小事讲起，讲着讲着改口，也可以先说「我不知道该怎么问」。它会试着听出这些事为什么连在一起。想往下走的时候，再一起找出哪一步值得换个做法。
@@ -83,7 +85,9 @@
 
 > 想象对方只读到你对他处境的描述，还没看到任何建议。他能从中认出自己为什么走到今天、哪些地方说不清、最想有什么不同吗？如果去掉建议就只剩“你很纠结”，先回到他的经历里。
 
-可以读读[同一句话在不同处境里](skills/thinking-partner/references/contrasts.md)、[换会话后怎样找回理解](skills/thinking-partner/references/continuity.md)，或者自己试试[画画群的两种情节](evals/README.md)。[早期四组对照](evals/street-walk/README.md)保留了当时的原答和局限。仓库里的示例已脱敏，个别试答不能代表稳定效果。
+可以开两个新对话，一个明确启用技能，另一个关闭技能，讲同一件事。把两边的建议都遮住。哪一处细节帮你说出了自己一直没讲明白的事？也可能两边都没有。
+
+可以读读[同一句话在不同处境里](skills/thinking-partner/references/contrasts.md)、[换会话后怎样找回理解](skills/thinking-partner/references/continuity.md)，或者自己试试[画画群的两种情节](evals/README.md)。[早期四组对照](evals/street-walk/README.md)保留了当时的原答和局限。那次试用没有证明加载技能能稳定提高质量。仓库里的示例已脱敏，个别试答不能代表稳定效果。
 
 ---
 
